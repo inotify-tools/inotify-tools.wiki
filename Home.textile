@@ -272,7 +272,7 @@ total  access  modify  filename
 
         <p>If inotify-tools doesn't quite do what you want, take a look at these programs.</p>
 
-        <p><b><a href="http://pyinotify.sourceforge.net/">pyinotify</a></b> - high-level Python interface to inotify, makes it very easy to write Python based scripts for watching files.</p>
+        <p><b><a href="https://github.com/seb-m/pyinotify">pyinotify</a></b> - high-level Python interface to inotify, makes it very easy to write Python based scripts for watching files.</p>
 
         <p><b><a href="http://sourceforge.net/projects/iwatch">IWatch</a></b> - simple Perl script using inotify to watch files and directories, sending notifications of file changes by e-mail.</p>
 
