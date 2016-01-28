@@ -32,6 +32,12 @@
         <p><code>apt-get install inotify-tools</code></p>
         <p><a href="mailto:ryanryan52@gmail.com">Ryan Niebur</a> is the Debian package maintainer.</p>
 
+        <h3>Void Linux</h3>
+        <p>inotify-tools is available in Void Linux.  It can be installed with the following command:</p>
+        <p><code>xbps-install inotify-tools</code></p>
+        <p><a href="mailto:gottox@voidlinux.eu">Enno Boland</a> is the Void Linux package maintainer.</p>
+
+
         <h3>ALT Linux</h3>
         <p>inotify-tools is available in the <a href="http://altlinux.com/index.php?module=sisyphus">Sisyphus</a> repository.  With ALT Linux Sisyphus you can install by the following command:</p>
         <p><code>apt-get install inotify-tools</code></p>
