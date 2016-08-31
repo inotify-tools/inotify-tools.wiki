@@ -67,7 +67,7 @@
         <p>comes with inotify-tools by default</p> 
 
         <h3>PLD Linux</h3>
-        <p>inotify-tools is available in PLD Linux. It can be installed with the following command:</p>
+        <p><a href="https://github.com/pld-linux/inotify-tools">inotify-tools</a> is available in PLD Linux. It can be installed with the following command:</p>
         <p><code>poldek -u inotify-tools</p>
 
         <h3>Everyone Else</h3>
