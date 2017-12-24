@@ -37,6 +37,12 @@
         <p><code>xbps-install inotify-tools</code></p>
         <p><a href="mailto:gottox@voidlinux.eu">Enno Boland</a> is the Void Linux package maintainer.</p>
 
+        <h3>FreeBSD</h3>
+        <p>inotify-tools is available as a port and package.  It can be installed with the following command:</p>
+        <p><code>pkg install inotify-tools</code></p>
+        or
+        <p><code>cd /usr/ports/sysutils/inotify-tools/ && make install clean</code></p>
+        <p><a href="mailto:yuri@rawbw.com">Yuri</a> is the FreeBSD package maintainer.</p>
 
         <h3>ALT Linux</h3>
         <p>inotify-tools is available in the <a href="http://altlinux.com/index.php?module=sisyphus">Sisyphus</a> repository.  With ALT Linux Sisyphus you can install by the following command:</p>
