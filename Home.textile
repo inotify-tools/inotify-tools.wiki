@@ -17,6 +17,10 @@
 
         <p>Thanks to the hard work of a few people, some lucky users can also obtain inotify-tools through their distribution's package manager.  If your distribution is listed here but does not have the most up-to-date version, you can try pestering the listed package maintainer.  If your distribution is <i>not</i> listed here but it <i>does</i> provide inotify-tools, <a href="mailto:radu.voicilas@gmail.com">let me know</a>!</p>
 
+        <h3>Mageia</h3>
+        <p>inotify-tools is available in the Mageia core repository. You can install it with:</p>
+        <p><code>urpmi inotify-tools</code></p>
+
         <h3>Fedora</h3>
         <p>inotify-tools is available through the Fedora Extras repository.  Just do:</p>
         <p><code>yum install inotify-tools</code></p>
