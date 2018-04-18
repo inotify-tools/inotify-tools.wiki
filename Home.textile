@@ -26,6 +26,13 @@
         <p><code>yum install inotify-tools</code></p>
         <p><a href="mailto:adel.gadllah@gmail.com">Adel Gadllah</a> is the Fedora package maintainer.</p>
 
+        <h3>CentOS/RHEL 7</h3>
+        <p>inotify-tools is available through the EPEL repository.  Install EPEL :</p>
+        <p><code>yum install -y epel-release && yum update</code></p>
+        <p>Then install package:</p>
+        <p><code>yum install inotify-tools</code></p>
+        <p>v3.14-8.el7.x86_64 as of 4-18-2018</p>
+
         <h3>Gentoo</h3>
         <p>inotify-tools is available in Gentoo's official portage tree. You can simply run:</p>
         <p><code>emerge inotify-tools</code></p> to install it
