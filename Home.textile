@@ -48,6 +48,10 @@
         <p><code>xbps-install inotify-tools</code></p>
         <p><a href="mailto:gottox@voidlinux.eu">Enno Boland</a> is the Void Linux package maintainer.</p>
 
+        <h3>Alpine Linux</h3>
+        <p>inotify-tools is available in the Alpine Linux main repository. You can install it with:</p>
+        <p><code>apk add inotify-tools</code></p>
+
         <h3>FreeBSD</h3>
         <p>inotify-tools is available as a port and package.  It can be installed with the following command:</p>
         <p><code>pkg install inotify-tools</code></p>
