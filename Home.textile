@@ -74,6 +74,11 @@
         <p><code>pacman -S inotify-tools</code></p>
         <p><a href="mailto:">Sergej Pupykin</a> is the Arch Linux package maintainer.</p>
 
+        <h3>NixOS Linux</h3>
+        <p>inotify-tools is available in nixpkgs. It can be installed with the following command:</p>
+        <p><code>nix-env -i inotify-tools</code></p>
+        <p>Github users marcweber and pSub are the NixOS package maintainers.</p>
+
         <h3>Source Mage GNU/Linux</h3>
         <p>inotify-tools can be installed with the following command:</p>
         <p><code>cast inotify-tools</code></p>
