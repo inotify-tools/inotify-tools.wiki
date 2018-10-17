@@ -31,6 +31,8 @@
         <p><code>yum install -y epel-release && yum update</code></p>
         <p>Then install package:</p>
         <p><code>yum install inotify-tools</code></p>
+        <p>In case of CentOS-7</p>
+        <p><code>yum --enablerepo=epel install inotify-tools</code></p>
         <p>v3.14-8.el7.x86_64 as of 4-18-2018</p>
 
         <h3>Gentoo</h3>
