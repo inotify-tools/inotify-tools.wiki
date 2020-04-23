@@ -3,7 +3,7 @@
 
         <p>inotify-tools 3.14 is the latest version, released on the 7th of March 2010.</p>
 
-        <p><b>Quick links:</b> <a href="https://lists.sourceforge.net/lists/listinfo/inotify-tools-general">mailing list</a>, <a href="http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz">download</a>, <a href="http://wiki.github.com/rvoicilas/inotify-tools/">Github project page</a>, <a href="mailto:rohan@mcgovern.id.au">e-mail author</a>, <a href="mailto:radu.voicilas@gmail.com">e-mail maintainer</a><!--, <a href="api">libinotifytools API docs</a>-->.</p>
+        <p><b>Quick links:</b> <a href="http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz">download</a>, <a href="http://wiki.github.com/rvoicilas/inotify-tools/">Github project page</a>, <a href="mailto:rohan@mcgovern.id.au">e-mail author</a>, <a href="mailto:radu.voicilas@gmail.com">e-mail maintainer</a><!--, <a href="api">libinotifytools API docs</a>-->.</p>
 
         <ol>
           <li><a href="#getting">Getting inotify-tools</a></li>
@@ -191,8 +191,6 @@ Ulrich Holeschak for the idea and initial implementation).</li>
           <li>Now contains libinotifytools, a simple C library for developers who want to use inotify.</li>
         </ul>
 
-        <p><b>4 October 2006:</b> <a href="https://lists.sourceforge.net/lists/listinfo/inotify-tools-general">inotify-tools mailing list</a> created, also intended for general inotify discussion.</p>
-
         <p><b>3 October 2006:</b> inotify-tools 2.6 released.  Changes:</p>
         <ul>
           <li>Fixed an issue which could cause the --format option to give incorrect output when an event occurs which would generate an empty string.  Thanks to Dawid Gajownik for testing the 2.5 release.</li>
@@ -226,7 +224,7 @@ Ulrich Holeschak for the idea and initial implementation).</li>
 
         <p>inotify-tools is written by Rohan McGovern (<a href="mailto:rohan@mcgovern.id.au">mail</a>, <a href="http://rohanpm.net/">web</a>).  The current version of inotify-tools is considered stable. As of 30 January 2020 the project is maintained by Eric Curtin (<a href="mailto:radu.voicilas@gmail.com">mail</a>).</p>
 
-        <p>If you have a question which others could benefit from the answer to, or if you want to make suggestions about future development of inotify-tools, send mail to the <a href="https://lists.sourceforge.net/lists/listinfo/inotify-tools-general">mailing list</a>.  General queries about development with inotify are also welcome here.</p>
+        <p>If you have a question which others could benefit from the answer to, or if you want to make suggestions about future development of inotify-tools, open an issue or pull request.  General queries about development with inotify are also welcome here.</p>
 
         <p>You may also want to see the <a href="http://wiki.github.com/rvoicilas/inotify-tools/">Github project page</a>.</p>
 
