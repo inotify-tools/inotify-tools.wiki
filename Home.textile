@@ -104,7 +104,7 @@
 
         <h2><a name="news">News</a></h2>
 
-	<p><b>30 January 2020:</b> Release notes moved to <a href="https://github.com/inotify-tools/inotify-tools/releases>releases</a></p>
+	<p><b>30 January 2020:</b> Release notes moved to <a href="https://github.com/inotify-tools/inotify-tools/releases">releases</a></p>
 
 	<p><b>7 March 2010:</b> inotify-tools 3.14 released. Most of the changes are patches from our users or package maintainers. Thank you!</p>
 
