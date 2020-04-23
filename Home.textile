@@ -222,7 +222,7 @@ Ulrich Holeschak for the idea and initial implementation).</li>
 
         <h2><a name="info">Info</a></h2>
 
-        <p>inotify-tools is written by Rohan McGovern (<a href="mailto:rohan@mcgovern.id.au">mail</a>, <a href="http://rohanpm.net/">web</a>).  The current version of inotify-tools is considered stable. As of 6th of June 2009 the project is maintained by Radu Voicilas (<a href="mailto:radu.voicilas@gmail.com">mail</a>).</p>
+        <p>inotify-tools is written by Rohan McGovern (<a href="mailto:rohan@mcgovern.id.au">mail</a>, <a href="http://rohanpm.net/">web</a>).  The current version of inotify-tools is considered stable. As of 30 January 2020 the project is maintained by Eric Curtin (<a href="mailto:radu.voicilas@gmail.com">mail</a>).</p>
 
         <p>If you have a question which others could benefit from the answer to, or if you want to make suggestions about future development of inotify-tools, send mail to the <a href="https://lists.sourceforge.net/lists/listinfo/inotify-tools-general">mailing list</a>.  General queries about development with inotify are also welcome here.</p>
 
