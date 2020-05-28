@@ -1,8 +1,6 @@
         <h1>inotify-tools</h1>
         <p>inotify-tools is a C library and a set of command-line programs for Linux providing a simple interface to <a href="http://en.wikipedia.org/wiki/Inotify">inotify</a>.  These programs can be used to monitor and act upon filesystem events.  A more detailed description of the programs is <a href="#info">further down the page.</a>  The programs are written in C and have no dependencies other than a Linux kernel supporting inotify.</p>
 
-        <p>inotify-tools 3.14 is the latest version, released on the 7th of March 2010.</p>
-
         <p><b>Quick links:</b> <a href="http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz">download</a>, <a href="http://wiki.github.com/rvoicilas/inotify-tools/">Github project page</a>, <a href="mailto:rohan@mcgovern.id.au">e-mail author</a>, <a href="mailto:radu.voicilas@gmail.com">e-mail maintainer</a><!--, <a href="api">libinotifytools API docs</a>-->.</p>
 
         <ol>
@@ -13,7 +11,7 @@
         </ol>
 
         <h2><a name="getting">Getting inotify-tools</a></h2>
-        <p>You can <a href="http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz">download inotify-tools</a> and compile and install it the usual way.</p>
+        <p>You can <a href="https://github.com/inotify-tools/inotify-tools/releases">download inotify-tools</a> and compile and install it the usual way.</p>
 
         <p>Thanks to the hard work of a few people, some lucky users can also obtain inotify-tools through their distribution's package manager.  If your distribution is listed here but does not have the most up-to-date version, you can try pestering the listed package maintainer.  If your distribution is <i>not</i> listed here but it <i>does</i> provide inotify-tools, <a href="mailto:radu.voicilas@gmail.com">let me know</a>!</p>
 
