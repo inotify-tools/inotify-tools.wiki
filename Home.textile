@@ -240,18 +240,18 @@ Ulrich Holeschak for the idea and initial implementation).</li>
 <pre><code>
 #!/bin/sh
 
-# get the current path
-CURPATH=`pwd`
+cwd=$(pwd)
 
-inotifywait -mr --timefmt '%d/%m/%y %H:%M' --format '%T %w %f' \
--e close_write /tmp/test | while read date time dir file; do
+inotifywait -mr \
+  --timefmt '%d/%m/%y %H:%M' --format '%T %w %f' \
+  -e close_write /tmp/test |
+while read -r date time dir file; do
+       changed_abs=${dir}${file}
+       changed_rel=${changed_abs#"$cwd"/}
 
-       FILECHANGE=${dir}${file}
-       # convert absolute path to relative
-       FILECHANGEREL=`echo "$FILECHANGE" | sed 's_'$CURPATH'/__'`
-
-       rsync --progress --relative -vrae 'ssh -p 22'  $FILECHANGEREL usernam@example.com:/backup/root/dir && \
-       echo "At ${time} on ${date}, file $FILECHANGE was backed up via rsync"
+       rsync --progress --relative -vrae 'ssh -p 22' "$changed_rel" \
+           usernam@example.com:/backup/root/dir && \
+       echo "At ${time} on ${date}, file $changed_abs was backed up via rsync" >&2
 done
 </code></pre>
 
