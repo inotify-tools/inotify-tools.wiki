@@ -261,10 +261,9 @@ done
 <h4>inotifywait example 2</h4>
 <pre><code>#!/bin/sh
 
-EVENT=$(inotifywait --format '%e' ~/file1)
-[ $? != 0 ] && exit
-[ "$EVENT" = "MODIFY" ] && echo 'file modified!'
-[ "$EVENT" = "DELETE_SELF" ] && echo 'file deleted!'
+event=$(inotifywait --format '%e' ~/file1) || exit
+[ "$event" = "MODIFY" ] && echo 'file modified!' >&2
+[ "$event" = "DELETE_SELF" ] && echo 'file deleted!' >&2
 # etc...
 </code></pre>
 
