@@ -237,8 +237,7 @@ Ulrich Holeschak for the idea and initial implementation).</li>
         <p>This command simply blocks for inotify events, making it appropriate for use in shell scripts.  It can watch any set of files and directories, and can recursively watch entire directory trees.</p>
 
         <h4>inotifywait example 1 (thanks to Nick Lothian)</h4>
-<pre><code>
-#!/bin/sh
+<pre><code>#!/bin/sh
 
 cwd=$(pwd)
 
