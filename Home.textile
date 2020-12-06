@@ -319,5 +319,6 @@ total  access  modify  filename
         <p><b><a href="http://distanz.ch/inotail/">inotail</a></b> - a version of the <i>tail</i> utility which uses inotify to avoid polling for changes.</p>
 
         <p><b><a href="http://sourceforge.net/projects/notitools/files/">notitools</a></b> - some useful inotify tools.</p>
-
+        
+        <p><b><a href="https://github.com/quitesimpleorg/adhocify">adhocify</a></b> - can launch scripts upon inotify events. requires no config files.
         <p><b>Something else</b> - <a href="mailto:radu.voicilas@gmail.com">let me know</a> if you know of any other useful inotify related programs.</p>
