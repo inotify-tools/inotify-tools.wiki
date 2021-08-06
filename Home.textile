@@ -79,6 +79,11 @@
         <p><code>nix-env -i inotify-tools</code></p>
         <p>Github users marcweber and pSub are the NixOS package maintainers.</p>
 
+        <h3>Guix System</h3>
+        <p>A package is available in the main repo and it can be installed with the following command:</p>
+        <p><code>guix install inotify-tools</code></p>
+
+
         <h3>Source Mage GNU/Linux</h3>
         <p>inotify-tools can be installed with the following command:</p>
         <p><code>cast inotify-tools</code></p>
