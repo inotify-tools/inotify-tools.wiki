@@ -41,7 +41,7 @@
         <h3>Debian/Ubuntu</h3>
         <p>inotify-tools is available in Debian's official repositories.  You can install it by:</p>
         <p><code>apt-get install inotify-tools</code></p>
-        <p><a href="mailto:KAction@debian.org">Dmitry Bogatov</a> is the Debian package maintainer.</p>
+        <p><a href="mailto:eriberto@debian.org">Joao Eriberto Mota Filho</a> is the Debian package maintainer.</p>
 
         <h3>Void Linux</h3>
         <p>inotify-tools is available in Void Linux.  It can be installed with the following command:</p>
