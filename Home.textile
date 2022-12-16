@@ -19,6 +19,10 @@
         <p>inotify-tools is available in the Mageia core repository. You can install it with:</p>
         <p><code>urpmi inotify-tools</code></p>
 
+        <h3>OpenSUSE</h3>
+        <p>inotify-tools is available through the distribution's repositories.  Just do:</p>
+        <p><code>zypper in inotify-tools</code></p>
+
         <h3>Fedora</h3>
         <p>inotify-tools is available through the Fedora Extras repository.  Just do:</p>
         <p><code>dnf install inotify-tools</code></p>
