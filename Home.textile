@@ -106,7 +106,7 @@
         <p><code>poldek -u inotify-tools</p>
 
         <h3>Everyone Else</h3>
-        <p>Download inotify-tools source from <a href="http://github.com/downloads/rvoicilas/inotify-tools/inotify-tools-3.14.tar.gz">Github project page</a> then compile and install:</p>
+        <p>Download inotify-tools source from <a href="https://github.com/inotify-tools/inotify-tools/releases">Github project page</a> then compile and install:</p>
         <p><code>./autogen.sh && ./configure --prefix=/usr && make && su -c 'make install'</code></p>
 
         <h2><a name="news">News</a></h2>
